@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "YTBoosters- Boost Views & Subs",
+    "slug": "youtubeboostersofficial",
+    "version": "1.2.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "youtubeboostersofficial",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.youtubeboostersofficial.app"
+    },
+    "android": {
+      "package": "com.youtubeboostersofficial.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "versionCode":21,
+      "compileSdkVersion": 35,
+      "targetSdkVersion": 35,
+
+      "usesCleartextTraffic": true,
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "@react-native-google-signin/google-signin"
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "owner": "YoutubeBoosters",
+        "projectId": "985e3d4c-70f7-447d-a972-45667ff3d3e9"
+      }
+    }
+  }
+}
